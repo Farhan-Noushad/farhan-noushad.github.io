@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farhan Noushad | Digital Content Creator &amp; Video Editor</title>
+    <meta name="description" content="Executive dark-mode portfolio of Farhan Noushad — Dubai-based Digital Content Creator, Video Editor & Channel Manager with 17.8K+ subscribers and 7.46M+ lifetime views.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                        display: ['Space Grotesk', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        :root {
+            --bg-base: #07040F;
+            --bg-elevated: #0F091D;
+            --glass-surface: rgba(19, 12, 36, 0.78);
+            --border-subtle: rgba(139, 92, 246, 0.24);
+            --border-hover: rgba(229, 184, 75, 0.55);
+            --gold-bright: #FCE39D;
+            --gold-primary: #E5B84B;
+            --gold-deep: #C58F28;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: #F8F7FC;
+            overflow-x: hidden;
+        }
+
+        /* Custom Metallic Gold & Velvet Purple Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #07040F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #7C3AED 0%, #E5B84B 50%, #C58F28 100%);
+            border-radius: 9999px;
+        }
+
+        /* 80% Premium Purple / 20% Subtle Electric Blue Ambient Canvas with Warm Gold Hint */
+        .ambient-canvas {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background:
+                radial-gradient(circle at 16% 12%, rgba(124, 58, 237, 0.26) 0%, transparent 46%),
+                radial-gradient(circle at 84% 14%, rgba(229, 184, 75, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 86% 56%, rgba(59, 130, 246, 0.14) 0%, transparent 44%),
+                radial-gradient(circle at 20% 84%, rgba(91, 33, 182, 0.18) 0%, transparent 46%),
+                linear-gradient(180deg, #07040F 0%, #0F091D 52%, #07040F 100%);
+        }
+
+        /* Frosted Midnight-Violet Glass Card */
+        .glass-card {
+            background: var(--glass-surface);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            box-shadow: 0 22px 48px -24px rgba(3, 1, 10, 0.92), inset 0 1px 0 0 rgba(252, 227, 157, 0.08);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(229, 184, 75, 0.52);
+            box-shadow: 0 26px 54px -20px rgba(124, 58, 237, 0.32), 0 12px 28px -12px rgba(229, 184, 75, 0.20), inset 0 1px 0 0 rgba(252, 227, 157, 0.18);
+        }
+
+        /* 80% Royal Purple / Orchid -> 20% Electric Indigo / Sapphire Button with Gold Rim */
+        .btn-purple-blue {
+            background: linear-gradient(135deg, #9333EA 0%, #7C3AED 58%, #4F46E5 84%, #2563EB 100%);
+            border: 1px solid rgba(229, 184, 75, 0.45);
+            box-shadow: 0 12px 30px -8px rgba(124, 58, 237, 0.56), 0 4px 16px -6px rgba(229, 184, 75, 0.22);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease, border-color 0.2s ease;
+        }
+
+        .btn-purple-blue:hover {
+            filter: brightness(1.08);
+            border-color: rgba(252, 227, 157, 0.72);
+            box-shadow: 0 16px 36px -6px rgba(139, 92, 246, 0.62), 0 8px 22px -6px rgba(229, 184, 75, 0.32);
+            transform: translateY(-1px);
+        }
+
+        /* Display Gradient Text: 80% Orchid & Royal Purple -> 20% Sapphire Blue */
+        .text-purple-blue-gradient {
+            background: linear-gradient(135deg, #C084FC 0%, #8B5CF6 68%, #3B82F6 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Luminous Orchid-to-Champagne-Gold Headline Accent */
+        .text-orchid-gold-gradient {
+            background: linear-gradient(135deg, #C084FC 0%, #E5B84B 52%, #FCE39D 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Pure Metallic Champagne Gold Gradient (#FCE39D -> #E5B84B -> #C58F28) */
+        .text-gold-metallic {
+            background: linear-gradient(135deg, #FCE39D 0%, #E5B84B 52%, #C58F28 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .bg-gold-metallic {
+            background: linear-gradient(135deg, #FCE39D 0%, #E5B84B 52%, #C58F28 100%);
+        }
+
+        /* Champagne Gold Hairline Trim & Badges (~10-12% Luxury Accent) */
+        .gold-hairline-top {
+            background: linear-gradient(90deg, transparent 0%, rgba(229, 184, 75, 0.72) 50%, transparent 100%);
+        }
+
+        .gold-pill-badge {
+            background: linear-gradient(135deg, rgba(229, 184, 75, 0.20) 0%, rgba(197, 143, 40, 0.12) 100%);
+            border: 1px solid rgba(229, 184, 75, 0.52);
+            color: #FCE39D;
+            box-shadow: 0 4px 16px -6px rgba(229, 184, 75, 0.28);
+        }
+
+        .gold-hero-pill {
+            background: linear-gradient(135deg, rgba(24, 15, 48, 0.88) 0%, rgba(19, 12, 36, 0.88) 100%);
+            border: 1px solid rgba(229, 184, 75, 0.48);
+            box-shadow: 0 8px 26px -10px rgba(229, 184, 75, 0.30);
+        }
+
+        .gold-active-filter {
+            background: linear-gradient(135deg, #6D28D9 0%, #4C1D95 100%);
+            border: 1px solid rgba(229, 184, 75, 0.62);
+            box-shadow: 0 10px 24px -8px rgba(229, 184, 75, 0.30), inset 0 1px 0 0 rgba(252, 227, 157, 0.22);
+        }
+
+        .gold-section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(139, 92, 246, 0.28) 22%, rgba(229, 184, 75, 0.62) 50%, rgba(59, 130, 246, 0.26) 78%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-purple-600 selection:text-white">
+    <!-- Ambient 80% Purple / 20% Subtle Blue Backdrop -->
+    <div class="ambient-canvas"></div>
+
+    <!-- ========================================== -->
+    <!-- 1. STICKY GLASS NAVIGATION                 -->
+    <!-- ========================================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-[#07040F]/84 backdrop-blur-xl border-b border-[#E5B84B]/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between">
+            <!-- Brand Monogram & Wordmark with Metallic Champagne Gold Trim -->
+            <a href="#" class="flex items-center gap-3 group">
+                <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#5B21B6] via-[#7C3AED] to-[#2563EB] border border-[#E5B84B]/65 font-display font-bold text-sm flex items-center justify-center group-hover:scale-105 transition shadow-[0_0_20px_rgba(229,184,75,0.28)]">
+                    <span class="text-gold-metallic">FN</span>
+                </span>
+                <span class="font-display font-bold text-base sm:text-lg tracking-tight text-[#F8F7FC] flex items-center gap-1.5">
+                    Farhan Noushad
+                    <span class="text-[#E5B84B] text-xs">&#10022;</span>
+                </span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#A79EC4]" aria-label="Primary Navigation">
+                <a href="#channels" class="hover:text-[#FCE39D] transition">Channels</a>
+                <a href="#portfolio" class="hover:text-[#FCE39D] transition">Portfolio</a>
+                <a href="#workflow" class="hover:text-[#FCE39D] transition">Workflow</a>
+                <a href="#credentials" class="hover:text-[#FCE39D] transition">Credentials</a>
+                <a href="#contact" class="hover:text-[#FCE39D] transition">Contact</a>
+            </nav>
+
+            <!-- Right Primary Hire / WhatsApp CTA & Mobile Hamburger -->
+            <div class="flex items-center gap-2.5">
+                <a href="https://wa.me/971557308603" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-white">
+                    <svg class="w-4 h-4 text-[#FCE39D] shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                    </svg>
+                    Hire / WhatsApp
+                </a>
+
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-2.5 rounded-xl bg-purple-500/15 border border-[#E5B84B]/30 text-[#F8F7FC] hover:bg-purple-500/25 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Hamburger Menu Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0F091D]/95 backdrop-blur-xl border-b border-[#E5B84B]/25 px-4 pt-2 pb-5 space-y-1">
+            <a href="#channels" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-[#A79EC4] hover:bg-purple-500/20 hover:text-[#FCE39D]">Channels</a>
+            <a href="#portfolio" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-[#A79EC4] hover:bg-purple-500/20 hover:text-[#FCE39D]">Portfolio</a>
+            <a href="#workflow" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-[#A79EC4] hover:bg-purple-500/20 hover:text-[#FCE39D]">Workflow</a>
+            <a href="#credentials" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-[#A79EC4] hover:bg-purple-500/20 hover:text-[#FCE39D]">Credentials</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-[#A79EC4] hover:bg-purple-500/20 hover:text-[#FCE39D]">Contact</a>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+        <!-- ========================================== -->
+        <!-- 2. HERO SECTION & 4-CARD METRICS STRIP     -->
+        <!-- ========================================== -->
+        <section class="pt-28 pb-14 sm:pt-36 sm:pb-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-5xl mx-auto text-center">
+                <!-- Status Pill with Pulsing Gold-Emerald Dot -->
+                <div class="gold-hero-pill inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full text-purple-100 text-xs sm:text-sm font-semibold mb-7">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E5B84B] opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-gradient-to-tr from-emerald-400 to-[#FCE39D]"></span>
+                    </span>
+                    <span><span class="text-[#E5B84B]">&#10022;</span> Available Immediately <span class="text-[#E5B84B] mx-1">&bull;</span> Based in Dubai, UAE</span>
+                </div>
+
+                <!-- Main Headline -->
+                <h1 class="font-display font-bold text-3xl sm:text-5xl lg:text-[3.35rem] tracking-tight text-[#F8F7FC] leading-[1.13] mb-6">
+                    Digital Content Creator &amp; Video Editor Driving
+                    <span class="text-orchid-gold-gradient block sm:inline">High-Retention Growth</span>
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="max-w-3xl mx-auto text-[#A79EC4] text-base sm:text-lg leading-relaxed mb-9">
+                    Scaling YouTube channels to <strong class="text-[#FCE39D] font-semibold">7.4M+ lifetime views</strong> and <strong class="text-[#F8F7FC] font-semibold">17.8K+ subscribers</strong> through high-retention Shorts &amp; Reels editing, dual-format vertical livestreaming, and AI-powered production workflows.
+                </p>
+
+                <!-- Primary & Secondary CTAs -->
+                <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3.5 mb-14">
+                    <a href="#portfolio" class="btn-purple-blue w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full text-white font-semibold text-sm">
+                        <span class="text-[#FCE39D]">&#10022;</span>
+                        Explore Portfolio
+                    </a>
+
+                    <a href="https://wa.me/971557308603" target="_blank" rel="noopener noreferrer" class="glass-card w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-[#F8F7FC] font-semibold text-sm hover:bg-purple-500/20">
+                        <svg class="w-4 h-4 text-[#E5B84B] shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                        </svg>
+                        Message on WhatsApp
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/farhan-noushad" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="glass-card w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-[#F8F7FC] font-semibold text-sm hover:bg-purple-500/20">
+                        <svg class="w-4 h-4 text-[#60A5FA] shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+
+                <!-- 4-Card Stats Strip -->
+                <div class="max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                    <div class="glass-card rounded-2xl p-6 text-center relative overflow-hidden border-[#E5B84B]/35">
+                        <div class="gold-hairline-top absolute top-0 left-0 right-0 h-[1px]"></div>
+                        <div class="font-display font-bold text-3xl sm:text-4xl text-gold-metallic mb-1">
+                            7.4M+
+                        </div>
+                        <div class="text-xs sm:text-sm font-medium text-[#A79EC4]">Lifetime YouTube Views</div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 text-center">
+                        <div class="font-display font-bold text-3xl sm:text-4xl text-[#C084FC] mb-1">
+                            17.8K+
+                        </div>
+                        <div class="text-xs sm:text-sm font-medium text-[#A79EC4]">Combined Subscribers</div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 text-center">
+                        <div class="font-display font-bold text-3xl sm:text-4xl text-[#60A5FA] mb-1">2</div>
+                        <div class="text-xs sm:text-sm font-medium text-[#A79EC4]">Active Gaming Channels</div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 text-center">
+                        <div class="font-display font-bold text-3xl sm:text-4xl text-[#F59E0B] mb-1">4</div>
+                        <div class="text-xs sm:text-sm font-medium text-[#A79EC4]">Verified Certifications</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="gold-section-divider"></div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 3. FEATURED YOUTUBE CHANNELS (#channels)   -->
+        <!-- ========================================== -->
+        <section id="channels" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="font-display text-xs uppercase tracking-widest text-gold-metallic font-bold block mb-2">&#10022; 01 // Owned &amp; Managed Channels</span>
+                        <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F8F7FC]">Featured Channels</h2>
+                    </div>
+                    <p class="text-[#A79EC4] text-sm sm:text-base max-w-md">
+                        End-to-end channel strategy, high-retention vertical editing, live broadcasts, and organic audience growth.
+                    </p>
+                </div>
+
+                <!-- 2-Column Desktop Grid -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+                    <!-- Card 1: Fight Club Gaming (Flagship with Metallic Champagne Gold Trim) -->
+                    <article class="glass-card rounded-3xl p-7 sm:p-8 relative overflow-hidden flex flex-col justify-between border-[#E5B84B]/45">
+                        <div class="gold-hairline-top absolute top-0 left-0 right-0 h-[1px]"></div>
+                        <div class="absolute -top-20 -right-20 w-56 h-56 rounded-full bg-[#7C3AED]/25 blur-3xl pointer-events-none"></div>
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/35 text-purple-200">
+                                    @fightclubgaming_tv
+                                </span>
+                                <span class="gold-pill-badge text-[11px] uppercase tracking-wider font-bold px-3 py-1 rounded-full">
+                                    &#10022; FLAGSHIP CHANNEL
+                                </span>
+                            </div>
+
+                            <h3 class="font-display font-bold text-2xl text-[#F8F7FC] mb-1.5">Fight Club Gaming</h3>
+                            <div class="text-xs sm:text-sm font-semibold text-[#FCE39D] mb-4">17.8K+ Subscribers &bull; 7.4M+ Views</div>
+
+                            <p class="text-[#A79EC4] text-sm sm:text-base leading-relaxed mb-7">
+                                Long-form gaming storytelling, high-CTR thumbnail engineering, YouTube SEO optimization, and multi-format vertical &amp; horizontal livestreams built for sustained audience growth.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <a href="https://youtube.com/@fightclubgaming_tv" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-white font-semibold text-xs sm:text-sm">
+                                Visit Channel &#8599;
+                            </a>
+                            <a href="https://youtube.com/@fightclubgaming_tv/shorts" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-100 font-semibold text-xs sm:text-sm hover:bg-purple-500/25 hover:text-white transition">
+                                Shorts
+                            </a>
+                            <a href="https://youtube.com/@fightclubgaming_tv/streams" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-100 font-semibold text-xs sm:text-sm hover:bg-purple-500/25 hover:text-white transition">
+                                Streams
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: WWE Fight Club Gaming -->
+                    <article class="glass-card rounded-3xl p-7 sm:p-8 relative overflow-hidden flex flex-col justify-between">
+                        <div class="absolute -top-20 -right-20 w-56 h-56 rounded-full bg-[#3B82F6]/20 blur-3xl pointer-events-none"></div>
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/35 text-purple-200">
+                                    @wwefightclubgaming
+                                </span>
+                                <span class="text-[11px] uppercase tracking-wider font-bold px-3 py-1 rounded-full bg-gradient-to-r from-purple-500/20 to-blue-500/25 border border-blue-400/35 text-blue-200">
+                                    SHORTS &amp; HIGHLIGHTS
+                                </span>
+                            </div>
+
+                            <h3 class="font-display font-bold text-2xl text-[#F8F7FC] mb-1.5">WWE Fight Club Gaming</h3>
+                            <div class="text-xs sm:text-sm font-semibold text-[#60A5FA] mb-4">High-Retention Vertical &amp; Match Edits</div>
+
+                            <p class="text-[#A79EC4] text-sm sm:text-base leading-relaxed mb-7">
+                                Fast-paced WWE 2K25 match simulations, viral Shorts &amp; Reels pacing, layered crowd-pop sound design, and high-engagement sports-entertainment storytelling.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <a href="https://youtube.com/@wwefightclubgaming" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-white font-semibold text-xs sm:text-sm">
+                                Visit Channel &#8599;
+                            </a>
+                            <a href="https://youtube.com/@wwefightclubgaming/shorts" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-100 font-semibold text-xs sm:text-sm hover:bg-purple-500/25 hover:text-white transition">
+                                Shorts
+                            </a>
+                            <a href="https://youtube.com/@wwefightclubgaming/videos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-100 font-semibold text-xs sm:text-sm hover:bg-purple-500/25 hover:text-white transition">
+                                Videos
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="gold-section-divider"></div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 4. INTERACTIVE PORTFOLIO SHOWCASE          -->
+        <!-- ========================================== -->
+        <section id="portfolio" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                    <div>
+                        <span class="font-display text-xs uppercase tracking-widest text-gold-metallic font-bold block mb-2">&#10022; 02 // Selected Productions</span>
+                        <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F8F7FC]">Interactive Portfolio Showcase</h2>
+                    </div>
+                    <p class="text-[#A79EC4] text-sm sm:text-base max-w-md">
+                        Filter by channel or format, click <strong class="text-[#FCE39D] font-medium">View Case Study</strong> to inspect the editing breakdown &amp; tools, or watch live on YouTube.
+                    </p>
+                </div>
+
+                <!-- Interactive Category Filter Tabs -->
+                <div class="flex flex-wrap gap-2.5 mb-9" role="tablist" aria-label="Portfolio Category Filters">
+                    <button type="button" class="filter-btn gold-active-filter px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-[#FCE39D]" data-filter="All Work">All Work</button>
+                    <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-purple-500/15 border border-purple-400/25 text-[#A79EC4] hover:bg-purple-500/25 hover:text-[#F8F7FC] transition" data-filter="Fight Club Gaming">Fight Club Gaming</button>
+                    <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-purple-500/15 border border-purple-400/25 text-[#A79EC4] hover:bg-purple-500/25 hover:text-[#F8F7FC] transition" data-filter="WWE Fight Club Gaming">WWE Fight Club Gaming</button>
+                    <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-purple-500/15 border border-purple-400/25 text-[#A79EC4] hover:bg-purple-500/25 hover:text-[#F8F7FC] transition" data-filter="Shorts & Reels">Shorts &amp; Reels</button>
+                    <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-purple-500/15 border border-purple-400/25 text-[#A79EC4] hover:bg-purple-500/25 hover:text-[#F8F7FC] transition" data-filter="Livestreams">Livestreams</button>
+                </div>
+
+                <!-- 6 Curated Case Study Cards Grid -->
+                <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="gold-section-divider"></div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 5. CREATIVE & AI WORKFLOW STACK            -->
+        <!-- ========================================== -->
+        <section id="workflow" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="font-display text-xs uppercase tracking-widest text-gold-metallic font-bold block mb-2">&#10022; 03 // Production Pipeline</span>
+                        <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F8F7FC]">Creative &amp; AI Workflow Stack</h2>
+                    </div>
+                    <p class="text-[#A79EC4] text-sm sm:text-base max-w-md">
+                        A fast, modern production pipeline engineered for high-retention short-form and long-form storytelling.
+                    </p>
+                </div>
+
+                <!-- 4-Card Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Card 1: CapCut & Dynamic Pacing -->
+                    <div class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#8B5CF6]/30 via-[#7C3AED]/25 to-[#E5B84B]/20 border border-[#E5B84B]/40 text-[#FCE39D] flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-[#F8F7FC] mb-2">CapCut &amp; Dynamic Pacing</h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                Hook-first cuts, kinetic captions, and beat-synced sound design engineered for Reels &amp; Shorts retention.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-purple-500/20 flex items-center justify-between text-xs">
+                            <span class="text-purple-200 font-semibold">Reels &amp; Shorts</span>
+                            <span class="text-[#E5B84B] font-semibold">Editing</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: OBS Studio & Aitum Vertical -->
+                    <div class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#7C3AED]/30 via-[#4F46E5]/25 to-[#3B82F6]/25 border border-blue-400/40 text-[#60A5FA] flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.636 18.364a9 9 0 010-12.728m12.728 0a9 9 0 010 12.728m-9.9-2.829a5 5 0 010-7.07m7.072 0a5 5 0 010 7.07M13 12a1 1 0 11-2 0 1 1 0 012 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-[#F8F7FC] mb-2">OBS Studio &amp; Aitum Vertical</h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                Simultaneous 16:9 &amp; 9:16 livestreaming and instant vertical replay capture for real-time Shorts clipping.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-purple-500/20 flex items-center justify-between text-xs">
+                            <span class="text-purple-200 font-semibold">Dual-Canvas Live</span>
+                            <span class="text-[#60A5FA] font-semibold">Broadcast</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Google AI Studio & Flow -->
+                    <div class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#8B5CF6]/30 via-[#7C3AED]/25 to-[#E5B84B]/20 border border-[#E5B84B]/40 text-[#FCE39D] flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-[#F8F7FC] mb-2">Google AI Studio &amp; Flow</h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                AI-assisted scripting, generative visual sequences, and rapid ideation workflows accelerating content velocity.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-purple-500/20 flex items-center justify-between text-xs">
+                            <span class="text-purple-200 font-semibold">Generative AI</span>
+                            <span class="text-[#E5B84B] font-semibold">AI Suite</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Canva & YouTube Studio SEO -->
+                    <div class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#8B5CF6]/30 via-[#7C3AED]/25 to-[#3B82F6]/20 border border-purple-400/40 text-[#C084FC] flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-[#F8F7FC] mb-2">Canva &amp; YouTube Studio SEO</h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                High-CTR thumbnail systems, retention curve diagnostics, and search-driven metadata optimization.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-purple-500/20 flex items-center justify-between text-xs">
+                            <span class="text-purple-200 font-semibold">CTR &amp; Analytics</span>
+                            <span class="text-[#60A5FA] font-semibold">Growth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="gold-section-divider"></div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 6. CERTIFICATIONS & CREDENTIALS            -->
+        <!-- ========================================== -->
+        <section id="credentials" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="font-display text-xs uppercase tracking-widest text-gold-metallic font-bold block mb-2">&#10022; 04 // Verified Credentials</span>
+                        <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F8F7FC]">Certifications &amp; Credentials</h2>
+                    </div>
+                    <p class="text-[#A79EC4] text-sm sm:text-base max-w-md">
+                        Direct Coursera verification links and accredited business operations credentials.
+                    </p>
+                </div>
+
+                <!-- Balanced 2x2 Desktop Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Card 1: Featured with Champagne Gold Trim -->
+                    <article class="glass-card rounded-3xl p-7 flex flex-col justify-between relative overflow-hidden border-[#E5B84B]/45">
+                        <div class="gold-hairline-top absolute top-0 left-0 right-0 h-[1px]"></div>
+                        <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-[#E5B84B]/12 blur-3xl pointer-events-none"></div>
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-200">
+                                    Issued by Google / Coursera
+                                </span>
+                                <span class="gold-pill-badge text-xs font-bold px-3 py-1 rounded-full">
+                                    &#10022; FEATURED
+                                </span>
+                            </div>
+                            <h3 class="font-display font-bold text-xl text-[#F8F7FC] mb-2">
+                                Google Digital Marketing &amp; E-Commerce Certificate
+                            </h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                Full-funnel digital marketing, SEO optimization, social media growth strategy, and campaign analytics.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-purple-500/20 flex items-center justify-between gap-3">
+                            <span class="text-xs font-semibold text-[#FCE39D]">ID: O8PODC7YPXXY</span>
+                            <a href="https://www.coursera.org/account/accomplishments/professional-cert/O8PODC7YPXXY" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-white font-semibold text-xs">
+                                Verify Credential &#8599;
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-200">
+                                    Issued by Google / Coursera
+                                </span>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-200">
+                                    Professional Certificate
+                                </span>
+                            </div>
+                            <h3 class="font-display font-bold text-xl text-[#F8F7FC] mb-2">
+                                Google IT Support Professional Certificate
+                            </h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                Systems administration, networking, hardware/software diagnostics, and technical studio reliability.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-purple-500/20 flex items-center justify-between gap-3">
+                            <span class="text-xs font-semibold text-purple-200">ID: JYPJJF0STOLR</span>
+                            <a href="https://www.coursera.org/account/accomplishments/professional-cert/JYPJJF0STOLR" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-white font-semibold text-xs">
+                                Verify Credential &#8599;
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-200">
+                                    Issued via Coursera
+                                </span>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-200">
+                                    Professional Certificate
+                                </span>
+                            </div>
+                            <h3 class="font-display font-bold text-xl text-[#F8F7FC] mb-2">
+                                Tally Bookkeeping Professional Certificate
+                            </h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                Ledger reconciliation, structured commercial bookkeeping, and accurate financial documentation.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-purple-500/20 flex items-center justify-between gap-3">
+                            <span class="text-xs font-semibold text-purple-200">ID: CVEYXQTY69HY</span>
+                            <a href="https://www.coursera.org/account/accomplishments/professional-cert/CVEYXQTY69HY" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-white font-semibold text-xs">
+                                Verify Credential &#8599;
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/25 text-purple-200">
+                                    Issued by Avodha
+                                </span>
+                                <span class="gold-pill-badge text-xs font-semibold px-3 py-1 rounded-full">
+                                    Verified Credential &bull; Completed
+                                </span>
+                            </div>
+                            <h3 class="font-display font-bold text-xl text-[#F8F7FC] mb-2">
+                                Excel, Tally &amp; GST Certification
+                            </h3>
+                            <p class="text-[#A79EC4] text-sm leading-relaxed">
+                                Accredited certification in spreadsheet reporting, Tally ERP operations, and tax compliance workflows.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-purple-500/20 flex items-center justify-between gap-3">
+                            <span class="text-xs font-semibold text-[#FCE39D]">&#10003; Verified Credential &bull; Completed</span>
+                            <span class="text-xs font-medium text-[#A79EC4]">Avodha</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 7. EXECUTIVE CONTACT SECTION (#contact)    -->
+        <!-- ========================================== -->
+        <section id="contact" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="glass-card rounded-3xl p-7 sm:p-12 relative overflow-hidden border-[#E5B84B]/50 shadow-[0_24px_60px_-20px_rgba(229,184,75,0.22)]">
+                    <div class="gold-hairline-top absolute top-0 left-0 right-0 h-[1.5px]"></div>
+                    <div class="absolute -top-24 -left-24 w-64 h-64 rounded-full bg-[#7C3AED]/25 blur-3xl pointer-events-none"></div>
+                    <div class="absolute -bottom-24 -right-24 w-64 h-64 rounded-full bg-[#E5B84B]/12 blur-3xl pointer-events-none"></div>
+
+                    <div class="max-w-3xl mx-auto text-center mb-10 relative z-10">
+                        <span class="gold-hero-pill inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-purple-100 text-xs font-semibold mb-4">
+                            <span class="text-[#E5B84B]">&#10022;</span>
+                            Based in Dubai, UAE <span class="text-[#E5B84B]">&bull;</span> Immediate Joining <span class="text-[#E5B84B]">&bull;</span> Open to Full-Time &amp; Contract Roles
+                        </span>
+                        <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F8F7FC] mb-4">
+                            Ready to Elevate Your Brand's <span class="text-gold-metallic">Video Presence</span>
+                        </h2>
+                        <p class="text-[#A79EC4] text-sm sm:text-base leading-relaxed">
+                            Available for Content Creator, Video Editor, and Social Media / Channel Manager roles across Dubai. Connect directly via WhatsApp, phone, or LinkedIn.
+                        </p>
+                    </div>
+
+                    <!-- 3 Interactive Action Cards -->
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 relative z-10">
+                        <!-- Card 1: WhatsApp Direct -->
+                        <div class="p-6 rounded-2xl bg-[#07040F]/85 border border-purple-500/25 hover:border-[#E5B84B]/55 transition flex flex-col justify-between gap-5">
+                            <div>
+                                <div class="text-xs font-semibold uppercase tracking-wider text-[#FCE39D] mb-2">&#10022; WhatsApp Direct</div>
+                                <div class="font-display font-bold text-xl text-[#F8F7FC] mb-1">+971 55 730 8603</div>
+                                <p class="text-xs text-[#A79EC4]">Fastest response in Dubai (GMT+4). Tap to start a direct WhatsApp chat.</p>
+                            </div>
+                            <div>
+                                <a href="https://wa.me/971557308603" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full text-white font-semibold text-xs">
+                                    Message on WhatsApp &#8599;
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Call / Copy Number -->
+                        <div class="p-6 rounded-2xl bg-[#07040F]/85 border border-purple-500/25 hover:border-[#E5B84B]/55 transition flex flex-col justify-between gap-5">
+                            <div>
+                                <div class="text-xs font-semibold uppercase tracking-wider text-[#E5B84B] mb-2">&#10022; Call / Copy Number</div>
+                                <div class="font-display font-bold text-xl text-[#F8F7FC] mb-1">+971 55 730 8603</div>
+                                <p class="text-xs text-[#A79EC4]">One-click copy for interview scheduling or direct mobile call.</p>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <button id="copy-phone-btn" type="button" class="btn-purple-blue inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full text-white font-semibold text-xs">
+                                    Copy Number
+                                </button>
+                                <a href="tel:+971557308603" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-purple-500/15 border border-[#E5B84B]/35 text-[#FCE39D] font-semibold text-xs hover:bg-purple-500/25 transition">
+                                    Call Now
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: LinkedIn Profile -->
+                        <div class="p-6 rounded-2xl bg-[#07040F]/85 border border-purple-500/25 hover:border-[#E5B84B]/55 transition flex flex-col justify-between gap-5">
+                            <div>
+                                <div class="text-xs font-semibold uppercase tracking-wider text-[#60A5FA] mb-2">LinkedIn Profile</div>
+                                <div class="font-display font-bold text-lg text-[#F8F7FC] mb-1 truncate">linkedin.com/in/farhan-noushad</div>
+                                <p class="text-xs text-[#A79EC4]">Explore experience, verified credentials, and professional background.</p>
+                            </div>
+                            <div>
+                                <a href="https://www.linkedin.com/in/farhan-noushad" target="_blank" rel="noopener noreferrer" class="btn-purple-blue inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full text-white font-semibold text-xs">
+                                    Open LinkedIn &#8599;
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- 8. CLEAN FOOTER                            -->
+    <!-- ========================================== -->
+    <footer class="relative z-10 border-t border-[#E5B84B]/20 py-8 px-4 sm:px-6 lg:px-8 text-xs sm:text-sm text-[#A79EC4]">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-[#5B21B6] via-[#7C3AED] to-[#2563EB] border border-[#E5B84B]/55 font-display font-bold text-xs flex items-center justify-center">
+                    <span class="text-gold-metallic">FN</span>
+                </span>
+                <span class="font-display font-bold text-[#F8F7FC]">Farhan Noushad</span>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="https://youtube.com/@fightclubgaming_tv" target="_blank" rel="noopener noreferrer" class="hover:text-[#FCE39D] transition">Fight Club Gaming</a>
+                <span class="text-[#E5B84B]">&bull;</span>
+                <a href="https://youtube.com/@wwefightclubgaming" target="_blank" rel="noopener noreferrer" class="hover:text-[#FCE39D] transition">WWE Fight Club Gaming</a>
+                <span class="text-[#E5B84B]">&bull;</span>
+                <a href="https://www.linkedin.com/in/farhan-noushad" target="_blank" rel="noopener noreferrer" class="hover:text-[#FCE39D] transition">LinkedIn</a>
+            </div>
+
+            <div>&copy; 2026 Farhan Noushad &bull; Dubai, UAE</div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- CASE STUDY DETAIL MODAL                    -->
+    <!-- ========================================== -->
+    <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#07040F]/88 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="glass-card rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl border-[#E5B84B]/55">
+            <div class="gold-hairline-top h-[1.5px] w-full"></div>
+            <div id="modal-banner" class="h-44 p-5 flex flex-col justify-between bg-gradient-to-br from-[#7C3AED]/45 via-[#4F46E5]/25 to-[#07040F] relative overflow-hidden">
+                <div id="modal-svg-art" class="absolute inset-0 opacity-65 pointer-events-none"></div>
+                <div class="flex justify-end relative z-10">
+                    <button id="close-modal-btn" type="button" aria-label="Close Case Study" class="w-9 h-9 rounded-full bg-[#07040F]/75 border border-[#E5B84B]/40 text-white flex items-center justify-center hover:bg-purple-600/35 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="w-12 h-12 rounded-full bg-purple-500/25 backdrop-blur-md border border-[#E5B84B]/55 text-[#FCE39D] flex items-center justify-center mx-auto my-auto relative z-10">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-7">
+                <div class="flex flex-wrap items-center gap-2 mb-3">
+                    <span id="modal-channel" class="text-xs font-semibold px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/35 text-purple-200"></span>
+                    <span id="modal-metric" class="gold-pill-badge text-xs font-semibold px-3 py-1 rounded-full"></span>
+                </div>
+
+                <h3 id="modal-title" class="font-display font-bold text-xl sm:text-2xl text-[#F8F7FC] mb-4"></h3>
+
+                <div class="space-y-3 mb-6 max-h-[48vh] overflow-y-auto pr-1">
+                    <div class="p-3.5 rounded-2xl bg-[#07040F]/80 border border-purple-500/20">
+                        <div class="text-[11px] font-semibold uppercase tracking-wider text-[#C084FC] mb-1">Role Breakdown</div>
+                        <p id="modal-role" class="text-[#F8F7FC]/90 text-xs sm:text-sm leading-relaxed"></p>
+                    </div>
+
+                    <div class="p-3.5 rounded-2xl bg-[#07040F]/80 border border-purple-500/20">
+                        <div class="text-[11px] font-semibold uppercase tracking-wider text-[#60A5FA] mb-1">Tools Used</div>
+                        <p id="modal-tools" class="text-[#F8F7FC]/90 text-xs sm:text-sm leading-relaxed"></p>
+                    </div>
+
+                    <div class="p-3.5 rounded-2xl bg-[#07040F]/80 border border-[#E5B84B]/35">
+                        <div class="text-[11px] font-semibold uppercase tracking-wider text-[#FCE39D] mb-1">&#10022; Performance Impact</div>
+                        <p id="modal-impact" class="text-[#F8F7FC]/90 text-xs sm:text-sm leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a id="modal-watch-btn" href="https://youtube.com/@fightclubgaming_tv" target="_blank" rel="noopener noreferrer" class="btn-purple-blue flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full text-white font-semibold text-sm">
+                        Watch on YouTube &#8599;
+                    </a>
+                    <button id="modal-close-secondary" type="button" class="px-5 py-3 rounded-full bg-purple-500/15 border border-[#E5B84B]/35 text-[#FCE39D] font-semibold text-sm hover:bg-purple-500/25 transition">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- TOAST CONFIRMATION                         -->
+    <!-- ========================================== -->
+    <div id="copy-toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl bg-[#0F091D]/95 border border-[#E5B84B]/55 text-[#FCE39D] text-xs sm:text-sm font-semibold shadow-2xl backdrop-blur-xl">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#E5B84B]"></span>
+        <span>Phone number copied!</span>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- INTERACTIVE SCRIPT                         -->
+    <!-- ========================================== -->
+    <script>
+        (function () {
+            const projects = [
+                {
+                    title: 'Viral Gaming Shorts & Reels Engine',
+                    channel: 'Fight Club Gaming',
+                    metric: '7.4M+ Views • High Retention',
+                    roleTag: 'Shorts & Reels',
+                    categories: ['Shorts & Reels', 'Fight Club Gaming'],
+                    summary: 'Fast-paced 9:16 vertical Shorts crafted with 2-second visual hooks, kinetic captions, and beat-synced audio transitions.',
+                    roleBreakdown: 'End-to-end vertical editing, pattern-interrupt hook pacing inside the first 1.8 seconds, kinetic caption styling, and seamless loop endings.',
+                    tools: 'CapCut Pro, Canva, YouTube Studio Analytics',
+                    impact: 'Drove multi-million vertical feed reach contributing directly to 7.4M+ lifetime views and 17.8K+ organic channel subscribers.',
+                    gradient: 'from-[#7C3AED]/45 via-[#8B5CF6]/25 to-[#3B82F6]/20',
+                    svgArt: `<svg class="w-full h-full" viewBox="0 0 400 180" fill="none"><rect x="46" y="24" width="64" height="132" rx="14" stroke="#C084FC" stroke-width="1.6"/><path d="M140 134 L200 74 L250 102 L348 34" stroke="#E5B84B" stroke-width="2.2" stroke-linecap="round"/><circle cx="348" cy="34" r="5.5" fill="#FCE39D"/></svg>`,
+                    url: 'https://youtube.com/@fightclubgaming_tv/shorts'
+                },
+                {
+                    title: 'WWE 2K25 High-Impact Match Highlights',
+                    channel: 'WWE Fight Club Gaming',
+                    metric: 'High-Completion Verticals',
+                    roleTag: 'Shorts & Reels',
+                    categories: ['WWE Fight Club Gaming', 'Shorts & Reels'],
+                    summary: 'High-energy WWE 2K25 simulation highlights, dramatic finisher sequences, and tight narrative arcs built for vertical replay.',
+                    roleBreakdown: 'Match highlight selection, keyframed camera punch-ins, layered crowd-pop sound design, and dramatic pacing tailored for mobile feeds.',
+                    tools: 'CapCut Pro, Google AI Studio, Canva',
+                    impact: 'Sustained strong completion rates and repeat replays across mobile Shorts feeds, accelerating subscriber growth on @wwefightclubgaming.',
+                    gradient: 'from-[#8B5CF6]/45 via-[#4F46E5]/25 to-[#07040F]',
+                    svgArt: `<svg class="w-full h-full" viewBox="0 0 400 180" fill="none"><circle cx="200" cy="90" r="64" stroke="#C084FC" stroke-width="1.6"/><circle cx="200" cy="90" r="38" stroke="#E5B84B" stroke-width="1.5" stroke-dasharray="5 5"/><line x1="52" y1="90" x2="348" y2="90" stroke="#60A5FA" stroke-width="1.2"/></svg>`,
+                    url: 'https://youtube.com/@wwefightclubgaming/shorts'
+                },
+                {
+                    title: 'Dual-Format Vertical & Horizontal Livestreaming',
+                    channel: 'Fight Club Gaming',
+                    metric: 'Simulcast 16:9 & 9:16 Live',
+                    roleTag: 'Livestreams',
+                    categories: ['Livestreams', 'Fight Club Gaming'],
+                    summary: 'Simultaneous horizontal desktop and vertical mobile live broadcasts capturing both core subscribers and the vertical live feed.',
+                    roleBreakdown: 'Dual-canvas scene engineering, custom stream overlays, live audio mixing, and instant vertical replay marker capture during live broadcasts.',
+                    tools: 'OBS Studio, Aitum Vertical Plugin, Canva',
+                    impact: 'Expanded live concurrent discovery across mobile vertical feeds while generating ready-to-publish Short clips from every livestream.',
+                    gradient: 'from-[#7C3AED]/45 via-[#4F46E5]/25 to-[#07040F]',
+                    svgArt: `<svg class="w-full h-full" viewBox="0 0 400 180" fill="none"><rect x="34" y="38" width="174" height="104" rx="10" stroke="#C084FC" stroke-width="1.6"/><rect x="234" y="24" width="66" height="132" rx="10" stroke="#60A5FA" stroke-width="1.6"/><circle cx="346" cy="90" r="18" stroke="#E5B84B" stroke-width="1.6" stroke-dasharray="4 4"/></svg>`,
+                    url: 'https://youtube.com/@fightclubgaming_tv/streams'
+                },
+                {
+                    title: 'Long-Form Gaming Storytelling & SEO Scaling',
+                    channel: 'Fight Club Gaming',
+                    metric: 'Browse CTR & Watch Time',
+                    roleTag: 'Long-Form & SEO',
+                    categories: ['Fight Club Gaming'],
+                    summary: 'Structured long-form gaming episodes paired with high-contrast Canva thumbnails and search-driven YouTube SEO metadata.',
+                    roleBreakdown: 'Narrative arc editing, 15-second intro payoff structuring, high-CTR thumbnail packaging, and search-intent title/tag optimization.',
+                    tools: 'CapCut Pro, Canva, YouTube Studio Analytics',
+                    impact: 'Lifted browse click-through performance and strengthened average view duration across core long-form uploads.',
+                    gradient: 'from-[#9333EA]/45 via-[#7C3AED]/25 to-[#3B82F6]/20',
+                    svgArt: `<svg class="w-full h-full" viewBox="0 0 400 180" fill="none"><rect x="52" y="34" width="132" height="112" rx="12" stroke="#C084FC" stroke-width="1.6"/><rect x="216" y="34" width="132" height="112" rx="12" stroke="#60A5FA" stroke-width="1.6"/><path d="M92 90 L144 90 M256 90 L308 90" stroke="#E5B84B" stroke-width="2.2"/></svg>`,
+                    url: 'https://youtube.com/@fightclubgaming_tv/videos'
+                },
+                {
+                    title: 'WWE Pay-Per-View Event Simulations',
+                    channel: 'WWE Fight Club Gaming',
+                    metric: 'Event Search & Live Spikes',
+                    roleTag: 'WWE & Livestreams',
+                    categories: ['WWE Fight Club Gaming', 'Livestreams'],
+                    summary: 'Scheduled championship event simulations backed by trending search metadata, custom match cards, and live community interaction.',
+                    roleBreakdown: 'Event programming, custom match-card thumbnail design, live broadcast hosting, and post-stream VOD chapter optimization.',
+                    tools: 'OBS Studio, Canva, YouTube Studio SEO',
+                    impact: 'Captured peak search demand around major sports-entertainment events while turning live broadcasts into evergreen VOD views.',
+                    gradient: 'from-[#8B5CF6]/45 via-[#7C3AED]/30 to-[#3B82F6]/15',
+                    svgArt: `<svg class="w-full h-full" viewBox="0 0 400 180" fill="none"><path d="M35 145 Q 130 135, 205 85 T 365 32" stroke="#C084FC" stroke-width="2.2" fill="none"/><circle cx="205" cy="85" r="5" fill="#60A5FA"/><circle cx="365" cy="32" r="5.5" fill="#FCE39D"/></svg>`,
+                    url: 'https://youtube.com/@wwefightclubgaming/videos'
+                },
+                {
+                    title: 'AI-Assisted Script-to-Clip Rapid Pipeline',
+                    channel: 'Fight Club Gaming',
+                    metric: '2x Publishing Velocity',
+                    roleTag: 'AI & Shorts',
+                    categories: ['Shorts & Reels', 'Fight Club Gaming'],
+                    summary: 'Generative AI concept ideation, visual hook generation, and rapid editing workflows accelerating multi-channel output.',
+                    roleBreakdown: 'AI-assisted hook scripting, generative visual B-roll creation, and templated kinetic caption assembly for rapid daily publishing.',
+                    tools: 'Google AI Studio, Google Flow, CapCut AI, Canva AI',
+                    impact: 'Cut pre-production scripting and ideation time significantly while maintaining consistent visual polish across daily Shorts.',
+                    gradient: 'from-[#7C3AED]/45 via-[#4F46E5]/25 to-[#07040F]',
+                    svgArt: `<svg class="w-full h-full" viewBox="0 0 400 180" fill="none"><polygon points="200,22 330,90 200,158 70,90" stroke="#C084FC" stroke-width="1.6" fill="none"/><circle cx="200" cy="90" r="30" stroke="#E5B84B" stroke-width="1.6"/></svg>`,
+                    url: 'https://youtube.com/@fightclubgaming_tv'
+                }
+            ];
+
+            const portfolioGrid = document.getElementById('portfolio-grid');
+
+            function renderPortfolio(activeFilter) {
+                portfolioGrid.innerHTML = '';
+
+                const filtered = activeFilter === 'All Work'
+                    ? projects
+                    : projects.filter(item => item.categories.includes(activeFilter));
+
+                filtered.forEach(item => {
+                    const card = document.createElement('article');
+                    card.className = 'glass-card rounded-3xl overflow-hidden flex flex-col justify-between group hover:-translate-y-1';
+
+                    card.innerHTML = `
+                        <div>
+                            <div class="h-44 p-5 flex flex-col justify-between bg-gradient-to-br ${item.gradient} relative overflow-hidden">
+                                <div class="absolute inset-0 opacity-65 pointer-events-none">${item.svgArt}</div>
+                                <div class="flex items-center justify-between gap-2 relative z-10">
+                                    <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-[#07040F]/80 border border-purple-400/25 text-purple-100">${item.channel}</span>
+                                    <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-200">${item.roleTag}</span>
+                                </div>
+                                <div class="flex items-center justify-between text-[11px] font-semibold relative z-10">
+                                    <span class="gold-pill-badge px-2.5 py-1 rounded-lg">${item.metric}</span>
+                                </div>
+                            </div>
+
+                            <div class="p-6 pb-4">
+                                <h3 class="font-display font-bold text-lg text-[#F8F7FC] mb-2 leading-snug group-hover:text-[#FCE39D] transition">${item.title}</h3>
+                                <p class="text-[#A79EC4] text-xs sm:text-sm leading-relaxed">${item.summary}</p>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-2 flex items-center gap-2.5">
+                            <button type="button" class="case-study-btn flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-purple-500/15 border border-[#E5B84B]/35 text-[#FCE39D] font-semibold text-xs hover:bg-purple-500/25 transition">
+                                View Case Study
+                            </button>
+                            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="btn-purple-blue flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full text-white font-semibold text-xs">
+                                Watch &#8599;
+                            </a>
+                        </div>
+                    `;
+
+                    card.querySelector('.case-study-btn').addEventListener('click', () => openModal(item));
+                    portfolioGrid.appendChild(card);
+                });
+            }
+
+            // Filter Tabs Logic
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.filter-btn').forEach(b => {
+                        b.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-purple-500/15 border border-purple-400/25 text-[#A79EC4] hover:bg-purple-500/25 hover:text-[#F8F7FC] transition';
+                    });
+                    btn.className = 'filter-btn gold-active-filter px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-[#FCE39D]';
+                    renderPortfolio(btn.getAttribute('data-filter'));
+                });
+            });
+
+            // Case Study Modal Logic
+            const modal = document.getElementById('case-modal');
+            const modalBanner = document.getElementById('modal-banner');
+            const modalSvgArt = document.getElementById('modal-svg-art');
+            const modalChannel = document.getElementById('modal-channel');
+            const modalMetric = document.getElementById('modal-metric');
+            const modalTitle = document.getElementById('modal-title');
+            const modalRole = document.getElementById('modal-role');
+            const modalTools = document.getElementById('modal-tools');
+            const modalImpact = document.getElementById('modal-impact');
+            const modalWatchBtn = document.getElementById('modal-watch-btn');
+
+            function openModal(item) {
+                modalBanner.className = `h-44 p-5 flex flex-col justify-between bg-gradient-to-br ${item.gradient} relative overflow-hidden`;
+                modalSvgArt.innerHTML = item.svgArt;
+                modalChannel.textContent = item.channel;
+                modalMetric.textContent = item.metric;
+                modalTitle.textContent = item.title;
+                modalRole.textContent = item.roleBreakdown;
+                modalTools.textContent = item.tools;
+                modalImpact.textContent = item.impact;
+                modalWatchBtn.href = item.url;
+
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeModal() {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+
+            document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+            document.getElementById('modal-close-secondary').addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeModal();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+            });
+
+            // Smooth Mobile Hamburger Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.toggle('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+            });
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
+
+            // One-Click Copy Phone Number + Toast Confirmation
+            const copyPhoneBtn = document.getElementById('copy-phone-btn');
+            const copyToast = document.getElementById('copy-toast');
+            let toastTimer = null;
+
+            copyPhoneBtn.addEventListener('click', () => {
+                const phoneNumber = '+971 55 730 8603';
+                const tempInput = document.createElement('textarea');
+                tempInput.value = phoneNumber;
+                tempInput.setAttribute('readonly', '');
+                tempInput.style.position = 'absolute';
+                tempInput.style.left = '-9999px';
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand('copy');
+                } catch (err) {
+                    // Handled gracefully
+                }
+                document.body.removeChild(tempInput);
+
+                copyToast.classList.remove('hidden');
+                copyToast.classList.add('flex');
+                if (toastTimer) clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    copyToast.classList.add('hidden');
+                    copyToast.classList.remove('flex');
+                }, 2600);
+            });
+
+            // Initial Render
+            renderPortfolio('All Work');
+        })();
+    </script>
+</body>
+</html>
